@@ -1,0 +1,185 @@
+         ^
+SyntaxError: invalid syntax
+>>> touch task7.py
+  File "<stdin>", line 1
+    touch task7.py
+          ^
+SyntaxError: invalid syntax
+>>>
+KeyboardInterrupt
+>>>
+KeyboardInterrupt
+>>>
+KeyboardInterrupt
+>>>
+KeyboardInterrupt
+>>>
+KeyboardInterrupt
+>>>
+>>>
+>>> exit
+Use exit() or Ctrl-D (i.e. EOF) to exit
+>>>
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python3 task7.py
+  File "task7.py", line 3
+    ""Base class for other exceptions"""
+      ^
+SyntaxError: invalid syntax
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8a.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8a.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+  File "task7.py", line 4
+    ""Base class for other exceptions"""
+      ^
+SyntaxError: invalid syntax
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$  File "task7.py", line 4
+
+Command 'File' not found, did you mean:
+
+  command 'file' from deb file (1:5.38-4)
+  command 'vile' from deb vile (9.8t-3build1)
+  command 'kile' from deb kile (4:2.9.93-1build1)
+  command 'zile' from deb zile (2.4.14-7build1)
+
+Try: sudo apt install <deb name>
+
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$     ""Base class for other exceptions"""
+>       ^
+> SyntaxError: invalid syntax
+>
+>
+>
+> exit
+>
+> exit
+>
+> esc
+>
+> exit
+> -bash: unexpected EOF while looking for matching `"'
+-bash: syntax error: unexpected end of file
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ File "task7.py", line 4
+
+Command 'File' not found, did you mean:
+
+  command 'vile' from deb vile (9.8t-3build1)
+  command 'kile' from deb kile (4:2.9.93-1build1)
+  command 'zile' from deb zile (2.4.14-7build1)
+  command 'file' from deb file (1:5.38-4)
+
+Try: sudo apt install <deb name>
+
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$     ""Base class for other exceptions"""
+> -bash: unexpected EOF while looking for matching `"'
+-bash: syntax error: unexpected end of file
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ File "task7.py", line 4^C
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ ^C
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+Enter a number:
+Traceback (most recent call last):
+  File "task7.py", line 21, in <module>
+    guess = int(input("Enter a number: "))
+ValueError: invalid literal for int() with base 10: ''
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ ^C
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+Enter a number: 10
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+Enter a number: 10
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+  File "task7.py", line 40
+    print("Congratulations! You guessed it correctly.")
+                                                      ^
+IndentationError: unindent does not match any outer indentation level
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+  File "task7.py", line 40
+    print("Congratulations! You guessed it correctly.")
+                                                      ^
+IndentationError: unindent does not match any outer indentation level
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ ^C
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+  File "task7.py", line 40
+    print("Congratulations! You guessed it correctly.")
+                                                      ^
+IndentationError: unindent does not match any outer indentation level
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ ^C
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task7.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task7.py
+Enter a number: 10
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python3 task8.py
+Enter salary amount: 3000
+Traceback (most recent call last):
+  File "task8.py", line 16, in <module>
+    raise SalaryNotInRangeError(salary)
+__main__.SalaryNotInRangeError: Salary is not in (5000, 15000) range
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ ^C
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python3 task8.py
+Enter salary amount: 5000
+Traceback (most recent call last):
+  File "task8.py", line 16, in <module>
+    raise SalaryNotInRangeError(salary)
+__main__.SalaryNotInRangeError: Salary is not in (5000, 15000) range
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ nano task8a.py
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$ python task8a.py
+Enter salary amount: 3000
+Traceback (most recent call last):
+  File "task8a.py", line 14, in <module>
+    raise SalaryNotInRangeError(salary)
+__main__.SalaryNotInRangeError: 3000 -> Salary is not in (5000, 15000) range
+(logger-lab) student@6312vm-csr38:~/Desktop/logger-lab/src$
+
+# define Python user-defined exceptions
+class Error(Exception):
+  """Base class for other exceptions"""
+  pass
+
+class ValueTooSmallError(Error):
+  """Raised when the input value is too small"""
+  pass
+
+class ValueTooLargeError(Error):
+  """Raised when the input value is too large"""
+  pass
+
+# Start of Program
+# you need to guess this number
+number = 10
+
+# user guesses a number until he/she gets it right 
+while True: 
+   try: 
+     guess = int(input("Enter a number: ")) 
+     if guess == number: 
+        break 
+     elif guess < number: 
+        raise ValueTooSmallError 
+     elif guess > number:
+         raise ValueTooLargeError 
+   except ValueTooSmallError:
+      print("This value is too small, try again!")
+      print()
+   except ValueTooLargeError: 
+      print("This value is too large,try again!") 
+      print()
+
+   except ValueTooLargeError:
+      print("This value is too large, try again!") 
+      print()
+
+      print("Congratulations! You guessed it correctly.")
